@@ -3,3 +3,8 @@
 ### Something 1
 
 ### Something 2
+
+
+```mermaid
+classDiagram
+Rennauto ..> Auto
